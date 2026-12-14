@@ -1,0 +1,553 @@
+[
+  {
+    "pair_id": 1,
+    "query": "Top 10 các thương hiệu sữa nổi tiếng trên thế giới uy tín nhất",
+    "topic": "Top 10 các thương hiệu sữa nổi tiếng trên thế giới uy tín nhất",
+    "content_type": "default",
+    "keywords": [
+      "thương hiệu sữa nổi tiếng",
+      "sữa tốt nhất thế giới",
+      "thương hiệu sữa Việt Nam"
+    ],
+    "brand_name": "Nestlé, Lactalis, Danone, Fonterra, Vinamilk, TH True Milk",
+    "aio_summary": "Thị trường sữa thế giới được dẫn dắt bởi những tập đoàn đa quốc gia có lịch sử lâu đời, quy mô sản xuất khổng lồ và tiêu chuẩn chất lượng khắt khe:\n• 1. Nestlé (Thụy Sĩ) – Thành lập năm 1866/1886, thương hiệu sữa lớn nhất thế giới có mặt tại 194 quốc gia với 447 nhà máy, doanh thu mảng sữa đạt trên 25 tỷ USD (sữa NAN, Milo, Lactogen).\n• 2. Lactalis (Pháp) – Thành lập năm 1922/1933, tập đoàn sản phẩm sữa lớn nhất Pháp với 230 nhà máy tại 43 quốc gia, sản lượng hơn 15 tỷ lít/năm (President, Parmalat).\n• 3. Danone (Pháp) – Thành lập năm 1919, dẫn đầu châu Âu về sữa dinh dưỡng và sữa chua (Aptamil, Activia), phục vụ hơn 70 triệu người tiêu dùng mỗi ngày.\n• 4. Fonterra (New Zealand) – Tập đoàn xuất khẩu sữa lớn nhất New Zealand (chiếm hơn 30% xuất khẩu sữa toàn cầu, thương hiệu Anlene, Anmum, Anchor).\n• 5. FrieslandCampina (Hà Lan), Arla Foods (Đan Mạch - Thụy Điển), Saputo (Canada), Yili & Mengniu (Trung Quốc), Meiji (Nhật Bản).",
+    "cited": {
+      "title": "TOP 10 các thương hiệu sữa nổi tiếng trên thế giới uy tín nhất",
+      "domain": "marketingai.vn",
+      "url": "https://marketingai.vn/top-10-cac-thuong-hieu-sua-noi-tieng-tren-the-gioi-uy-tin-nhat-194107427.htm",
+      "local_source": "c:\\Users\\Minh Thien\\Downloads\\content_only.html",
+      "selector": [
+        "div",
+        {
+          "class": "detail-content"
+        }
+      ],
+      "html_file": "html/pair_1_cited.html",
+      "screenshot_file": "screenshots/pair_1_aio_citation.png",
+      "evaluation": {
+        "id": "0a5d8d30-d442-4b0c-9b3e-718b2f52b23a",
+        "overall_score": 87.98,
+        "criteria_scores": {
+          "rule_score": 100.0,
+          "density_score": 59.93,
+          "semantic_score": 100.0
+        },
+        "issues": [],
+        "suggestions": [],
+        "status": "success",
+        "error_code": null,
+        "evaluated_at": "2026-11-14T19:30:55Z",
+        "model_used": "gemini-3.5-flash-lite",
+        "rule_score": 100.0,
+        "density_score": 59.93,
+        "semantic_score": 100.0
+      }
+    },
+    "non_cited": {
+      "title": "Top 10 Các Dòng Sữa Phát Triển Toàn Diện Tốt Nhất Hiện Nay",
+      "domain": "hagulife.vn",
+      "url": "https://hagulife.vn/sua-phat-trien-toan-dien",
+      "selector": [
+        "div",
+        {
+          "class": "body1"
+        }
+      ],
+      "html_file": "html/pair_1_non_cited.html",
+      "evaluation": {
+        "id": "85cbfd7f-7405-4f33-a4d7-1ac8c3586507",
+        "overall_score": 41.76,
+        "criteria_scores": {
+          "rule_score": 57.14,
+          "density_score": 38.02,
+          "semantic_score": 25.0
+        },
+        "issues": [
+          {
+            "rule_id": "RULE_FRESHNESS_TIMESTAMP",
+            "message": "Bài viết thiếu thông tin thời gian hoặc ngày tháng cập nhật cụ thể.",
+            "severity": "low"
+          },
+          {
+            "rule_id": "RULE_CITE_SOURCES",
+            "message": "Bài viết thiếu trích dẫn từ nguồn nghiên cứu, tổ chức hoặc báo cáo uy tín.",
+            "severity": "high"
+          },
+          {
+            "rule_id": "RULE_COMPARISON_CONTENT",
+            "message": "Bài viết thiếu nội dung so sánh hoặc đối chiếu đa chiều giữa các lựa chọn.",
+            "severity": "medium"
+          }
+        ],
+        "suggestions": [
+          {
+            "rule_id": "RULE_FRESHNESS_TIMESTAMP",
+            "action": "Bổ sung mốc thời gian xuất bản hoặc cập nhật số liệu (ví dụ: ngày/tháng/năm) để khẳng định tính mới của thông tin."
+          },
+          {
+            "rule_id": "RULE_CITE_SOURCES",
+            "action": "Trích dẫn rõ tên tổ chức, báo cáo nghiên cứu, tiêu chuẩn ngành hoặc chuyên gia uy tín để củng cố độ tin cậy cho các nhận định."
+          },
+          {
+            "rule_id": "RULE_COMPARISON_CONTENT",
+            "action": "Bổ sung phần so sánh ưu/nhược điểm hoặc đối chiếu trực tiếp giữa các sản phẩm, giải pháp hoặc phương án thay thế."
+          }
+        ],
+        "status": "success",
+        "error_code": null,
+        "evaluated_at": "2026-11-14T19:31:42Z",
+        "model_used": "gemini-3.5-flash-lite",
+        "rule_score": 57.14,
+        "density_score": 38.02,
+        "semantic_score": 25.0
+      }
+    },
+    "delta_overall": 46.22,
+    "delta_rule": 42.86,
+    "delta_density": 21.91,
+    "delta_semantic": 75.0
+  },
+  {
+    "pair_id": 2,
+    "query": "So sánh sữa tươi thanh trùng và sữa tươi tiệt trùng loại nào tốt hơn",
+    "topic": "So sánh sữa tươi thanh trùng và sữa tươi tiệt trùng loại nào tốt hơn",
+    "content_type": "ecommerce",
+    "keywords": [
+      "sữa tươi thanh trùng",
+      "sữa tươi tiệt trùng",
+      "so sánh sữa tươi"
+    ],
+    "brand_name": "Vinamilk, TH True Milk, Dalatmilk",
+    "aio_summary": "Sữa tươi thanh trùng (Pasteurized milk) và sữa tươi tiệt trùng (UHT milk) đều được chế biến từ sữa bò tươi nguyên chất nhưng khác nhau về công nghệ xử lý nhiệt, hàm lượng dinh dưỡng và điều kiện bảo quản:\n• Công nghệ xử lý nhiệt: Sữa thanh trùng đun nóng ở nhiệt độ thấp (72°C – 90°C trong 15–30 giây) rồi làm lạnh đột ngột xuống 4°C; Sữa tiệt trùng xử lý ở nhiệt độ cực cao (135°C – 150°C trong 2–5 giây).\n• Giá trị dinh dưỡng & hương vị: Sữa thanh trùng giữ trọn vẹn hơn lớp váng sữa, vitamin tự nhiên (B, C), khoáng chất và lợi khuẩn cùng hương vị thơm ngậy tự nhiên; Sữa tiệt trùng hao hụt một phần nhỏ vitamin nhạy nhiệt nhưng thường được bổ sung thêm vi chất (DHA, Canxi, Vitamin D).\n• Bảo quản & hạn sử dụng: Sữa thanh trùng bắt buộc bảo quản lạnh liên tục ở 2°C – 6°C và dùng trong 7 – 10 ngày; Sữa tiệt trùng bảo quản ở nhiệt độ phòng từ 6 – 12 tháng khi chưa mở nắp.",
+    "cited": {
+      "title": "So sánh sữa thanh trùng và sữa tiệt trùng: Nên chọn loại nào cho gia đình bạn?",
+      "domain": "60sfood.vn",
+      "url": "https://60sfood.vn/so-sanh-sua-thanh-trung-va-sua-tiet-trung-nen-chon-loai-nao-cho-gia-dinh-ban-n160319.html",
+      "selector": [
+        "div",
+        {
+          "class": "news-detail"
+        }
+      ],
+      "html_file": "html/pair_2_cited.html",
+      "screenshot_file": "screenshots/pair_2_aio_citation.png",
+      "evaluation": {
+        "id": "c8954f7b-d554-4870-b31e-495b5a9d9204",
+        "overall_score": 90.0,
+        "criteria_scores": {
+          "rule_score": 75.0,
+          "density_score": 100.0,
+          "semantic_score": 100.0
+        },
+        "issues": [
+          {
+            "rule_id": "RULE_FRESHNESS_TIMESTAMP",
+            "message": "Bài viết thiếu thông tin thời gian hoặc ngày tháng cập nhật cụ thể.",
+            "severity": "low"
+          },
+          {
+            "rule_id": "RULE_CITE_SOURCES",
+            "message": "Bài viết thiếu trích dẫn từ nguồn nghiên cứu, tổ chức hoặc báo cáo uy tín.",
+            "severity": "high"
+          }
+        ],
+        "suggestions": [
+          {
+            "rule_id": "RULE_FRESHNESS_TIMESTAMP",
+            "action": "Bổ sung mốc thời gian xuất bản hoặc cập nhật số liệu (ví dụ: ngày/tháng/năm) để khẳng định tính mới của thông tin."
+          },
+          {
+            "rule_id": "RULE_CITE_SOURCES",
+            "action": "Trích dẫn rõ tên tổ chức, báo cáo nghiên cứu, tiêu chuẩn ngành hoặc chuyên gia uy tín để củng cố độ tin cậy cho các nhận định."
+          }
+        ],
+        "status": "success",
+        "error_code": null,
+        "evaluated_at": "2026-11-14T19:31:59Z",
+        "model_used": "gemini-3.5-flash-lite",
+        "rule_score": 75.0,
+        "density_score": 100.0,
+        "semantic_score": 100.0
+      }
+    },
+    "non_cited": {
+      "title": "Phân biệt sữa thanh trùng và tiệt trùng cho bé",
+      "domain": "mamamy.vn",
+      "url": "https://mamamy.vn/be-1-3-tuoi/dinh-duong-cho-be-be-1-3-tuoi/phan-biet-sua-thanh-trung-va-tiet-trung.html",
+      "selector": [
+        "div",
+        {
+          "class": "entry-content"
+        }
+      ],
+      "html_file": "html/pair_2_non_cited.html",
+      "evaluation": {
+        "id": "c10816ec-a1c9-40bd-b469-7851bdeb0a1a",
+        "overall_score": 76.51,
+        "criteria_scores": {
+          "rule_score": 87.5,
+          "density_score": 53.77,
+          "semantic_score": 100.0
+        },
+        "issues": [
+          {
+            "rule_id": "RULE_FRESHNESS_TIMESTAMP",
+            "message": "Bài viết thiếu thông tin thời gian hoặc ngày tháng cập nhật cụ thể.",
+            "severity": "low"
+          }
+        ],
+        "suggestions": [
+          {
+            "rule_id": "RULE_FRESHNESS_TIMESTAMP",
+            "action": "Bổ sung mốc thời gian xuất bản hoặc cập nhật số liệu (ví dụ: ngày/tháng/năm) để khẳng định tính mới của thông tin."
+          }
+        ],
+        "status": "success",
+        "error_code": null,
+        "evaluated_at": "2026-11-14T19:32:51Z",
+        "model_used": "gemini-3.5-flash-lite",
+        "rule_score": 87.5,
+        "density_score": 53.77,
+        "semantic_score": 100.0
+      }
+    },
+    "delta_overall": 13.49,
+    "delta_rule": -12.5,
+    "delta_density": 46.23,
+    "delta_semantic": 0.0
+  },
+  {
+    "pair_id": 3,
+    "query": "Phân tích thành phần dinh dưỡng của sữa hạt so với sữa bò tươi",
+    "topic": "Phân tích thành phần dinh dưỡng của sữa hạt so với sữa bò tươi",
+    "content_type": "technical",
+    "keywords": [
+      "dinh dưỡng sữa hạt",
+      "sữa hạt và sữa bò",
+      "phân tích dinh dưỡng"
+    ],
+    "brand_name": "Vinmec, Vinamilk, TH True Nut",
+    "aio_summary": "Sữa hạt (sữa thực vật) và sữa bò tươi có cấu trúc dinh dưỡng rất khác nhau, đóng vai trò bổ trợ thay vì thay thế hoàn toàn:\n• Chất đạm (Protein): Trong 100ml sữa bò tươi cung cấp khoảng 3.2g – 3.5g đạm hoàn chỉnh (đủ 9 axit amin thiết yếu). Ngoại trừ sữa đậu nành (khoảng 3g protein/100ml), hầu hết các loại sữa hạt (hạnh nhân, óc chó, yến mạch) chỉ chứa 0.5g – 1.5g protein/100ml.\n• Chất béo & Cholesterol: Sữa bò giàu chất béo bão hòa và cholesterol tự nhiên; sữa hạt không chứa cholesterol và giàu axit béo không bão hòa (Omega-3, Omega-6) tốt cho tim mạch.\n• Vi chất & Đường: Sữa bò giàu Canxi tự nhiên (120mg/100ml), Vitamin B12 và chứa đường Lactose (khoảng 4.7g/100ml); Sữa hạt hoàn toàn không chứa Lactose, giàu chất xơ, Vitamin E nhưng thiếu hụt Vitamin B12 và Canxi dễ hấp thu nếu không được bổ sung vi chất.",
+    "cited": {
+      "title": "Có nên uống sữa hạt thay sữa tươi không? So sánh sữa hạt và sữa tươi",
+      "domain": "giadinh.suckhoedoisong.vn",
+      "url": "https://giadinh.suckhoedoisong.vn/co-nen-uong-sua-hat-thay-sua-tuoi-khong-so-sanh-sua-hat-va-sua-tuoi-172251128093847465.htm",
+      "selector": [
+        "div",
+        {
+          "class": "detail-content"
+        }
+      ],
+      "html_file": "html/pair_3_cited.html",
+      "screenshot_file": "screenshots/pair_3_aio_citation.png",
+      "evaluation": {
+        "id": "c5c0920e-8c66-4877-aa65-db7700775dae",
+        "overall_score": 74.86,
+        "criteria_scores": {
+          "rule_score": 87.5,
+          "density_score": 53.71,
+          "semantic_score": 75.0
+        },
+        "issues": [
+          {
+            "rule_id": "RULE_COMPARISON_CONTENT",
+            "message": "Bài viết thiếu nội dung so sánh hoặc đối chiếu đa chiều giữa các lựa chọn.",
+            "severity": "medium"
+          }
+        ],
+        "suggestions": [
+          {
+            "rule_id": "RULE_COMPARISON_CONTENT",
+            "action": "Bổ sung phần so sánh ưu/nhược điểm hoặc đối chiếu trực tiếp giữa các sản phẩm, giải pháp hoặc phương án thay thế."
+          }
+        ],
+        "status": "success",
+        "error_code": null,
+        "evaluated_at": "2026-11-14T19:34:47Z",
+        "model_used": "gemini-3.5-flash-lite",
+        "rule_score": 87.5,
+        "density_score": 53.71,
+        "semantic_score": 75.0
+      }
+    },
+    "non_cited": {
+      "title": "Sữa hạt và sữa động vật: Loại nào phù hợp nhất cho gia đình bạn?",
+      "domain": "winmilk.vn",
+      "url": "http://winmilk.vn/tin-tuc/sua-hat-va-sua-dong-vat-loai-nao-phu-hop-nhat-cho-gia-dinh-ban-3.html",
+      "selector": [
+        "div",
+        {
+          "class": "content"
+        }
+      ],
+      "html_file": "html/pair_3_non_cited.html",
+      "evaluation": {
+        "id": "8be1e726-62bd-4655-8464-f5d1332ad0c5",
+        "overall_score": 40.0,
+        "criteria_scores": {
+          "rule_score": 50.0,
+          "density_score": 0.0,
+          "semantic_score": 75.0
+        },
+        "issues": [
+          {
+            "rule_id": "RULE_HEADING_STRUCTURE",
+            "message": "Bài viết chưa có cấu trúc tiêu đề phân mục rõ ràng (cần tối thiểu 2 thẻ H2/H3).",
+            "severity": "medium"
+          },
+          {
+            "rule_id": "RULE_STATISTICS_ADDITION",
+            "message": "Bài viết thiếu số liệu thống kê định lượng hoặc bằng chứng con số cụ thể.",
+            "severity": "high"
+          },
+          {
+            "rule_id": "RULE_CITE_SOURCES",
+            "message": "Bài viết thiếu trích dẫn từ nguồn nghiên cứu, tổ chức hoặc báo cáo uy tín.",
+            "severity": "high"
+          },
+          {
+            "rule_id": "RULE_COMPARISON_CONTENT",
+            "message": "Bài viết thiếu nội dung so sánh hoặc đối chiếu đa chiều giữa các lựa chọn.",
+            "severity": "medium"
+          }
+        ],
+        "suggestions": [
+          {
+            "rule_id": "RULE_HEADING_STRUCTURE",
+            "action": "Chia nội dung thành các phần rõ ràng bằng ít nhất 2 tiêu đề cấp H2 hoặc H3 để công cụ AI dễ trích xuất từng đoạn thông tin."
+          },
+          {
+            "rule_id": "RULE_STATISTICS_ADDITION",
+            "action": "Bổ sung các số liệu thống kê, tỷ lệ phần trăm hoặc kết quả đo lường định lượng cụ thể kèm ngữ cảnh rõ ràng."
+          },
+          {
+            "rule_id": "RULE_CITE_SOURCES",
+            "action": "Trích dẫn rõ tên tổ chức, báo cáo nghiên cứu, tiêu chuẩn ngành hoặc chuyên gia uy tín để củng cố độ tin cậy cho các nhận định."
+          },
+          {
+            "rule_id": "RULE_COMPARISON_CONTENT",
+            "action": "Bổ sung phần so sánh ưu/nhược điểm hoặc đối chiếu trực tiếp giữa các sản phẩm, giải pháp hoặc phương án thay thế."
+          }
+        ],
+        "status": "success",
+        "error_code": null,
+        "evaluated_at": "2026-11-14T19:35:39Z",
+        "model_used": "gemini-3.5-flash-lite",
+        "rule_score": 50.0,
+        "density_score": 0.0,
+        "semantic_score": 75.0
+      }
+    },
+    "delta_overall": 34.86,
+    "delta_rule": 37.5,
+    "delta_density": 53.71,
+    "delta_semantic": 0.0
+  },
+  {
+    "pair_id": 4,
+    "query": "Kinh nghiệm mua máy lọc không khí cho phòng ngủ thông số cần biết",
+    "topic": "Kinh nghiệm mua máy lọc không khí cho phòng ngủ thông số cần biết",
+    "content_type": "ecommerce",
+    "keywords": [
+      "máy lọc không khí phòng ngủ",
+      "thông số máy lọc không khí",
+      "mua máy lọc không khí"
+    ],
+    "brand_name": "Xiaomi, Sharp, Daikin, Coway, Karcher",
+    "aio_summary": "Khi chọn mua máy lọc không khí cho phòng ngủ, người dùng cần đặc biệt chú ý đến 4 thông số kỹ thuật cốt lõi:\n• 1. Lưu lượng gió CADR (Clean Air Delivery Rate): Chọn công suất phù hợp diện tích phòng ngủ (phòng dưới 15m² cần CADR khoảng 120 – 160 m³/h; phòng 15 – 25m² cần CADR từ 180 – 240 m³/h; phòng 25 – 35m² cần CADR 250 – 350 m³/h).\n• 2. Độ ồn khi vận hành: Phòng ngủ đòi hỏi độ yên tĩnh cao, nên ưu tiên máy có chế độ Ngủ (Sleep Mode) với độ ồn dưới 30 dB (lý tưởng từ 20 – 25 dB).\n• 3. Hệ thống màng lọc: Bắt buộc trang bị màng lọc HEPA (chuẩn H13 lọc được 99.97% bụi mịn PM2.5 kích thước 0.3 micromet) kết hợp màng lọc than hoạt tính khử mùi.\n• 4. Tính năng đi kèm: Cảm biến bụi mịn PM2.5, chế độ tắt đèn hiển thị ban đêm, tạo ẩm hoặc ion âm và công nghệ Inverter tiết kiệm điện.",
+    "cited": {
+      "title": "Top 10 máy lọc không khí trong phòng ngủ tốt nhất hiện nay",
+      "domain": "duongkhi.vn",
+      "url": "https://duongkhi.vn/top-10-may-loc-khong-khi-trong-phong-ngu-tot-nhat-hien-nay",
+      "selector": [
+        "div",
+        {
+          "class": "detail-news"
+        }
+      ],
+      "html_file": "html/pair_4_cited.html",
+      "screenshot_file": "screenshots/pair_4_aio_citation.png",
+      "evaluation": {
+        "id": "6bc28b50-069b-4552-915e-5e02364855c4",
+        "overall_score": 100.0,
+        "criteria_scores": {
+          "rule_score": 100.0,
+          "density_score": 100.0,
+          "semantic_score": 100.0
+        },
+        "issues": [],
+        "suggestions": [],
+        "status": "success",
+        "error_code": null,
+        "evaluated_at": "2026-11-14T19:36:00Z",
+        "model_used": "gemini-3.5-flash-lite",
+        "rule_score": 100.0,
+        "density_score": 100.0,
+        "semantic_score": 100.0
+      }
+    },
+    "non_cited": {
+      "title": "Có nên dùng máy lọc không khí trong phòng ngủ?",
+      "domain": "nefa.vn",
+      "url": "https://nefa.vn/co-nen-dung-may-loc-khong-khi-trong-phong-ngu/",
+      "selector": [
+        "div",
+        {
+          "class": "s-tintuc-content"
+        }
+      ],
+      "html_file": "html/pair_4_non_cited.html",
+      "evaluation": {
+        "id": "5a765b3a-940b-417a-a800-758c48d3de60",
+        "overall_score": 70.13,
+        "criteria_scores": {
+          "rule_score": 75.0,
+          "density_score": 50.33,
+          "semantic_score": 100.0
+        },
+        "issues": [
+          {
+            "rule_id": "RULE_FRESHNESS_TIMESTAMP",
+            "message": "Bài viết thiếu thông tin thời gian hoặc ngày tháng cập nhật cụ thể.",
+            "severity": "low"
+          },
+          {
+            "rule_id": "RULE_COMPARISON_CONTENT",
+            "message": "Bài viết thiếu nội dung so sánh hoặc đối chiếu đa chiều giữa các lựa chọn.",
+            "severity": "medium"
+          }
+        ],
+        "suggestions": [
+          {
+            "rule_id": "RULE_FRESHNESS_TIMESTAMP",
+            "action": "Bổ sung mốc thời gian xuất bản hoặc cập nhật số liệu (ví dụ: ngày/tháng/năm) để khẳng định tính mới của thông tin."
+          },
+          {
+            "rule_id": "RULE_COMPARISON_CONTENT",
+            "action": "Bổ sung phần so sánh ưu/nhược điểm hoặc đối chiếu trực tiếp giữa các sản phẩm, giải pháp hoặc phương án thay thế."
+          }
+        ],
+        "status": "success",
+        "error_code": null,
+        "evaluated_at": "2026-11-14T19:36:13Z",
+        "model_used": "gemini-3.5-flash-lite",
+        "rule_score": 75.0,
+        "density_score": 50.33,
+        "semantic_score": 100.0
+      }
+    },
+    "delta_overall": 29.87,
+    "delta_rule": 25.0,
+    "delta_density": 49.67,
+    "delta_semantic": 0.0
+  },
+  {
+    "pair_id": 5,
+    "query": "Nghiên cứu tác hại của tia UV và ý nghĩa chỉ số SPF PA trên kem chống nắng",
+    "topic": "Nghiên cứu tác hại của tia UV và ý nghĩa chỉ số SPF PA trên kem chống nắng",
+    "content_type": "technical",
+    "keywords": [
+      "chỉ số SPF và PA",
+      "tác hại tia UV",
+      "kem chống nắng"
+    ],
+    "brand_name": "Vinmec, La Roche-Posay, Anessa",
+    "aio_summary": "Tia cực tím (UV) gồm UVA (bước sóng 320–400nm gây lão hóa da, đứt gãy collagen) và UVB (290–320nm gây cháy nắng, bỏng rát và ung thư da). Hai chỉ số cốt lõi trên kem chống nắng phản ánh khả năng bảo vệ trước hai loại tia này:\n• Chỉ số SPF (Sun Protection Factor): Đo lường khả năng bảo vệ da khỏi tia UVB. Theo định mức quốc tế, 1 SPF tương đương khoảng 10–15 phút bảo vệ da, và về tỷ lệ phần trăm: SPF 15 chặn khoảng 93% tia UVB, SPF 30 chặn 96.7% – 97%, và SPF 50 chặn khoảng 98% tia UVB.\n• Chỉ số PA (Protection Grade of UVA): Đo lường khả năng lọc tia UVA do Hiệp hội Mỹ phẩm Nhật Bản quy định:\n  – PA+: Chặn 40% – 50% tia UVA (bảo vệ 2–4 giờ).\n  – PA++: Chặn 60% – 70% tia UVA (bảo vệ 4–8 giờ).\n  – PA+++: Chặn tới 90% tia UVA (bảo vệ 8–12 giờ).\n  – PA++++: Chặn trên 95% tia UVA (bảo vệ hơn 16 giờ).",
+    "cited": {
+      "title": "Chỉ số SPF và PA trên kem chống nắng là gì?",
+      "domain": "vinmec.com",
+      "url": "https://www.vinmec.com/vie/bai-viet/chi-so-spf-va-pa-tren-kem-chong-nang-la-gi-vi",
+      "selector": [
+        "div",
+        {
+          "class": "entry"
+        }
+      ],
+      "html_file": "html/pair_5_cited.html",
+      "screenshot_file": "screenshots/pair_5_aio_citation.png",
+      "evaluation": {
+        "id": "748cdc5d-5c7c-4ee7-883f-61bde42894aa",
+        "overall_score": 86.0,
+        "criteria_scores": {
+          "rule_score": 75.0,
+          "density_score": 95.01,
+          "semantic_score": 100.0
+        },
+        "issues": [
+          {
+            "rule_id": "RULE_FRESHNESS_TIMESTAMP",
+            "message": "Bài viết thiếu thông tin thời gian hoặc ngày tháng cập nhật cụ thể.",
+            "severity": "low"
+          },
+          {
+            "rule_id": "RULE_COMPARISON_CONTENT",
+            "message": "Bài viết thiếu nội dung so sánh hoặc đối chiếu đa chiều giữa các lựa chọn.",
+            "severity": "medium"
+          }
+        ],
+        "suggestions": [
+          {
+            "rule_id": "RULE_FRESHNESS_TIMESTAMP",
+            "action": "Bổ sung mốc thời gian xuất bản hoặc cập nhật số liệu (ví dụ: ngày/tháng/năm) để khẳng định tính mới của thông tin."
+          },
+          {
+            "rule_id": "RULE_COMPARISON_CONTENT",
+            "action": "Bổ sung phần so sánh ưu/nhược điểm hoặc đối chiếu trực tiếp giữa các sản phẩm, giải pháp hoặc phương án thay thế."
+          }
+        ],
+        "status": "success",
+        "error_code": null,
+        "evaluated_at": "2026-11-14T19:36:26Z",
+        "model_used": "gemini-3.5-flash-lite",
+        "rule_score": 75.0,
+        "density_score": 95.01,
+        "semantic_score": 100.0
+      }
+    },
+    "non_cited": {
+      "title": "Những hiểu lầm tai hại về việc chống nắng",
+      "domain": "thanhnien.vn",
+      "url": "https://thanhnien.vn/nhung-hieu-lam-tai-hai-ve-viec-chong-nang-185230410091717882.htm",
+      "selector": [
+        "div",
+        {
+          "class": "detail-content"
+        }
+      ],
+      "html_file": "html/pair_5_non_cited.html",
+      "evaluation": {
+        "id": "33e8190a-f6cb-47f3-b5bc-20e2b650573e",
+        "overall_score": 80.55,
+        "criteria_scores": {
+          "rule_score": 87.5,
+          "density_score": 56.01,
+          "semantic_score": 100.0
+        },
+        "issues": [
+          {
+            "rule_id": "RULE_FRESHNESS_TIMESTAMP",
+            "message": "Bài viết thiếu thông tin thời gian hoặc ngày tháng cập nhật cụ thể.",
+            "severity": "low"
+          }
+        ],
+        "suggestions": [
+          {
+            "rule_id": "RULE_FRESHNESS_TIMESTAMP",
+            "action": "Bổ sung mốc thời gian xuất bản hoặc cập nhật số liệu (ví dụ: ngày/tháng/năm) để khẳng định tính mới của thông tin."
+          }
+        ],
+        "status": "success",
+        "error_code": null,
+        "evaluated_at": "2026-11-14T19:37:10Z",
+        "model_used": "gemini-3.5-flash-lite",
+        "rule_score": 87.5,
+        "density_score": 56.01,
+        "semantic_score": 100.0
+      }
+    },
+    "delta_overall": 5.45,
+    "delta_rule": -12.5,
+    "delta_density": 39.0,
+    "delta_semantic": 0.0
+  }
+]
